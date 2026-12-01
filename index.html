@@ -114,6 +114,12 @@ input:focus,select:focus{outline:2px solid var(--green);border-color:var(--green
 @media (max-width:900px){.dsf .dsf-inner{grid-template-columns:1fr 1fr 1fr;gap:32px}.dsf .dsf-brand{grid-column:1/-1}}
 @media (max-width:600px){.dsf .dsf-inner{grid-template-columns:1fr 1fr;gap:28px 20px;padding-top:32px}.dsf .dsf-brand img{width:60px;height:60px}.dsf .dsf-about{grid-column:1/-1}.dsf .dsf-about ul{display:flex;flex-wrap:wrap;gap:0 18px}.dsf li a{padding:8px 0}.dsf .dsf-bar-inner{flex-direction:column}}
 </style>
+<style>
+/* 1 Dec 2026 design audit: no boxes inside boxes (rows with a dividing line instead), and shorter lines of text */
+.panel .card{border:0;border-radius:0;border-top:1px solid var(--border);padding:14px 0}
+.panel .card.low{background:none;border-top-color:var(--border)}
+.wrap p,.lede,.sub,.explain p{max-width:70ch}
+</style>
 </head>
 <body>
 <nav class="site"><div class="in">
